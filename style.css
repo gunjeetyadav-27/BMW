@@ -1,0 +1,391 @@
+@font-face {
+  font-family: helvetica;
+  src: url(Helvetica.ttf);
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  width: 100%;
+}
+
+main {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+main nav {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  padding: 1rem 1.5rem;
+  align-items: center;
+  background-color: transparent;
+  position: absolute;
+  z-index: 2;
+}
+main nav #left {
+  width: 100%;
+}
+main nav #left img {
+  height: 36px;
+  width: 36px;
+}
+main nav #left h3 {
+  display: none;
+}
+main nav #right {
+  width: 100%;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+main nav #right h3 {
+  color: white;
+  font-weight: 100;
+}
+main nav #right #map {
+  display: none;
+}
+main #banner {
+  width: 100%;
+  position: relative;
+}
+main #banner img {
+  width: 100%;
+  position: relative;
+}
+main #bottomblock {
+  width: 100%;
+  background: linear-gradient(transparent, rgb(0, 0, 0) 25%);
+  padding: 1.5rem;
+  padding-top: 4rem;
+  padding-bottom: 3rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2.6rem;
+  align-items: center;
+  justify-content: space-between;
+  position: absolute;
+  top: 28%;
+}
+main #bottomblock #headings {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+main #bottomblock h4 {
+  font-size: 1.5rem;
+  color: white;
+  font-weight: 350;
+  letter-spacing: 0.01rem;
+  font-size: 2.3rem;
+  display: flex;
+  text-align: center;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+main #bottomblock button {
+  width: -moz-fit-content;
+  width: fit-content;
+  border: none;
+  background-color: rgb(2, 103, 211);
+  color: white;
+  padding: 1rem 8rem;
+  font-weight: 750;
+}
+main #topblock {
+  height: 80%;
+  width: 100%;
+  background: linear-gradient(black 0.1%, transparent 30%);
+  position: absolute;
+  top: -13%;
+  font-size: 0.8rem;
+}
+main #view2 {
+  margin-top: 15rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding-bottom: 2rem;
+}
+main #view2 #heading {
+  color: black;
+  font-family: Arial, Helvetica, sans-serif;
+}
+main #view2 #heading h3 {
+  font-size: 2rem;
+  font-weight: 350;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+main #view2 #boxes {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+main #view2 #boxes #box1 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+  margin-top: 1.5rem;
+}
+main #view2 #boxes #box1 h2 {
+  font-weight: 100;
+  font-size: 2rem;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+main #view2 #boxes #box1 h3 {
+  font-weight: 100;
+  font-size: 2rem;
+  color: #262626;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+main #view2 #boxes #box1 button {
+  width: -moz-fit-content;
+  width: fit-content;
+  font-weight: 700;
+  padding: 1rem 5rem;
+  background-color: transparent;
+  border: 1px solid black;
+  border-radius: 0.2rem;
+}
+main #view2 #boxes #box2 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+  margin-top: 1.5rem;
+}
+main #view2 #boxes #box2 h2 {
+  font-weight: 100;
+  font-size: 2rem;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+main #view2 #boxes #box2 h3 {
+  font-weight: 100;
+  font-size: 2rem;
+  color: #262626;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+main #view2 #boxes #box2 button {
+  width: -moz-fit-content;
+  width: fit-content;
+  font-weight: 700;
+  padding: 1rem 5rem;
+  background-color: transparent;
+  border: 1px solid black;
+  border-radius: 0.2rem;
+}
+main #view2 #boxes #box3 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+  margin-top: 1.5rem;
+}
+main #view2 #boxes #box3 h2 {
+  font-weight: 100;
+  font-size: 2rem;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+main #view2 #boxes #box3 h3 {
+  font-weight: 100;
+  font-size: 2rem;
+  color: #262626;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+main #view2 #boxes #box3 button {
+  width: -moz-fit-content;
+  width: fit-content;
+  font-weight: 700;
+  padding: 1rem 5rem;
+  background-color: transparent;
+  border: 1px solid black;
+  border-radius: 0.2rem;
+}
+main #view3 {
+  width: 100%;
+  height: -moz-fit-content;
+  height: fit-content;
+  position: relative;
+  margin-top: 0rem;
+}
+main #view3 img {
+  width: 100%;
+}
+main #view3 #bottombox {
+  width: 100%;
+  background: linear-gradient(transparent, black 65%);
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 1.5rem;
+  padding-top: 8rem;
+  top: 40%;
+}
+main #view3 #bottombox #headings {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0rem;
+}
+main #view3 #bottombox h3 {
+  color: white;
+  padding: 4rem;
+  padding-bottom: 0rem;
+  font-weight: 350;
+  letter-spacing: 0.01rem;
+  font-size: 1.7rem;
+  display: flex;
+  text-align: center;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+main #view3 #bottombox p {
+  color: white;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  letter-spacing: 0.6rem;
+}
+main #view3 #bottombox button {
+  width: -moz-fit-content;
+  width: fit-content;
+  border: 1px solid white;
+  background-color: rgba(2, 103, 211, 0);
+  color: white;
+  padding: 1rem 5rem;
+}
+
+@media (min-width: 900px) {
+  main nav {
+    padding-left: 0rem;
+    padding-right: 0rem;
+    justify-content: space-between;
+    max-width: calc(100% - 12rem); /* matches 5rem + 5rem padding */
+    border-bottom: 1.5px solid white;
+  }
+  main nav #left {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 1rem;
+  }
+  main nav #left img {
+    height: 52px;
+    width: 52px;
+    margin-right: 1rem;
+  }
+  main nav #left h3 {
+    display: flex;
+    text-transform: capitalize;
+    color: white;
+    font-weight: 550;
+    font-family: helvetica;
+    font-size: 1rem;
+  }
+  main nav #right {
+    width: 50%;
+    display: flex;
+    justify-content: flex-end;
+    gap: 2rem;
+  }
+  main nav #right #ham {
+    display: none;
+  }
+  main nav #right #map {
+    display: flex;
+  }
+  main #banner {
+    height: 100vh;
+    background-image: url(Website_Banner_2_v3_desktop_16to9.webp);
+    background-size: cover;
+  }
+  main #banner img {
+    display: none;
+  }
+  main #bottomblock {
+    padding-top: 13rem;
+    padding-left: 7rem;
+    align-items: flex-start;
+    background: none;
+  }
+  main #bottomblock h4 {
+    display: none;
+  }
+  main #bottomblock button {
+    width: -moz-fit-content;
+    width: fit-content;
+    border-radius: 0.2rem;
+    padding: 1.1rem 3.1rem;
+    font-size: 0.9rem;
+  }
+  main #view2 {
+    display: flex;
+    margin-top: 2rem;
+    padding-bottom: 2rem;
+  }
+  main #view2 #boxes {
+    flex-direction: row;
+    align-items: flex-end;
+    gap: 16rem;
+  }
+  main #view2 #boxes #box1 h3 {
+    font-weight: 400;
+    font-size: 1.7rem;
+  }
+  main #view2 #boxes #box1 button {
+    padding: 1rem 2rem;
+  }
+  main #view2 #boxes #box2 h3 {
+    font-weight: 400;
+    font-size: 1.7rem;
+  }
+  main #view2 #boxes #box2 button {
+    padding: 1rem 2rem;
+  }
+  main #view2 #boxes #box3 h3 {
+    font-weight: 400;
+    font-size: 1.7rem;
+  }
+  main #view2 #boxes #box3 button {
+    padding: 1rem 2rem;
+    font-weight: 600;
+  }
+  main #view3 {
+    display: flex;
+    background-image: url(bm1.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 40vh;
+  }
+  main #view3 img {
+    display: none;
+  }
+  main #view3 #bottombox {
+    height: 196px;
+    background: linear-gradient(to left, transparent, black 50%);
+    align-items: flex-start;
+    padding: 0rem;
+  }
+  main #view3 #bottombox #headings {
+    align-items: flex-start;
+  }
+}/*# sourceMappingURL=style.css.map */
